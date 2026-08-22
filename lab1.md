@@ -67,7 +67,7 @@ Start Cisco Packet Tracer and create a new topology.
 
 The purpose of the exercise is to build the network yourself rather than simply watching someone else build it.
 
-<img width="1917" height="991" alt="Screenshot 2026-08-22 061554" src="https://github.com/user-attachments/assets/a9f2ef54-2b4e-48d4-8a55-5d14ca591186" />
+screenshot
 
 
 ---
